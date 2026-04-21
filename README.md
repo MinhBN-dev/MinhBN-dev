@@ -33,7 +33,6 @@
 
 | Project | Stack | Description |
 |---|---|---|
-| [Public Internet Toolkit](https://github.com/MinhBN-dev/public-internet-toolkit) | FastAPI · React · PostgreSQL · Docker | Quản lý & kiểm tra kết nối tài sản mạng công khai |
 | [Echoes Optimizer](https://github.com/MinhBN-dev/echoes-optimizer) | FastAPI · React · PostgreSQL · Docker | Chấm điểm & quản lý Echo trong Wuthering Waves theo công thức EVC 3.2 |
 
 ---
